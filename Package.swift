@@ -18,8 +18,8 @@ let package = Package(
     ],
     dependencies: [
         .package(
-            url: "https://github.com/apollographql/apollo-ios.git",
-            .upToNextMajor(from: "1.0.0")
+            url: "https://github.com/portolans/apollo-ios.git",
+            branch: "release--1.23.0"
         )
     ],
     targets: [
