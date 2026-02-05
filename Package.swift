@@ -5,10 +5,10 @@ import PackageDescription
 let package = Package(
     name: "DatadogApollo",
     platforms: [
-        .iOS(.v12),
-        .tvOS(.v12),
-        .macOS(.v12),
-        .watchOS(.v7)
+        .iOS(.v17),
+        .tvOS(.v17),
+        .macOS(.v14),
+        .watchOS(.v10)
     ],
     products: [
         .library(
@@ -19,7 +19,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/portolans/apollo-ios.git",
-            branch: "release--1.23.0"
+            branch: "dfed-release--1.23.0-websocket-replacement"
         )
     ],
     targets: [
