@@ -5,10 +5,10 @@ import PackageDescription
 let package = Package(
     name: "DatadogApollo",
     platforms: [
-        .iOS(.v12),
-        .tvOS(.v12),
-        .macOS(.v12),
-        .watchOS(.v7)
+        .iOS(.v17),
+        .tvOS(.v17),
+        .macOS(.v14),
+        .watchOS(.v10)
     ],
     products: [
         .library(
