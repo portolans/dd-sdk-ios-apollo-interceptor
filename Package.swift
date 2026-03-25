@@ -19,7 +19,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/portolans/apollo-ios.git",
-            branch: "release--1.23.0"
+            branch: "release--1.25.4"
         )
     ],
     targets: [
